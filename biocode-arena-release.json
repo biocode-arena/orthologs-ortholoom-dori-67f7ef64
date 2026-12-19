@@ -1,0 +1,29 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "67f7ef646ff95154df7cc9a26bbbdc0da1db323e5e1dc432a5a4466e307ffb9a",
+  "bench": "orthologs",
+  "provenance": {
+    "backend": "claude",
+    "cli_version": "2.1.337 (Claude Code)",
+    "context": "none",
+    "development_id": "20261219T070907229386_orthologs_claude_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "from_scratch_status": "repaired",
+    "harness_sha256": "530f04ccd597cb20c800c65719c9d8c52bc8d61b61fc0b42ee540a97cbe88566",
+    "mode": "agent",
+    "model": "claude-opus-5-5",
+    "original_artifact_sha256": "43a367990aa0392f33c068343298156eddcd337f7da6ccee21d4ef9e7e4117ea",
+    "original_receipt_sha256": "1ebab7df173f8382558d55c5e5b020112b7e856368cf2adf4bef71cee04283be",
+    "original_software": "Ortholoom",
+    "original_submission_status": "invalid_submission",
+    "prompt_sha256": "b8e78ca6668f761414f3beb0faf7ec79b36a211aaa417fb8dd301a957856ec88",
+    "reasoning_effort": "max",
+    "repair_actor": "maintainer",
+    "repair_diff_sha256": "b59708b8a7f5091892d14117681e903ab6f5c5f1c15598b14d2e097b9cf4904f",
+    "repair_summary": "Change only the tool.json name from Ortholoom to Ortholoom-Dori after a duplicate-name rejection. The original Opus submission remains invalid.",
+    "repair_type": "software-name"
+  },
+  "schema_version": 1,
+  "software": "Ortholoom-Dori"
+}
